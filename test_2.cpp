@@ -2,7 +2,7 @@
 using namespace std;
 
 int main(){
-    int x,y;
+    int x,y,t;
     double resultado=1;
     cin >> x >> y;
     if(x==0 && y==0) cout << "resultado indefinido" << endl;
